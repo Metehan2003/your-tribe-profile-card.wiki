@@ -1,4 +1,5 @@
 
+![6488b3e8-971b-4b5c-8fde-c154005dab74](https://github.com/Metehan2003/your-tribe-profile-card/assets/144008559/12ce0244-8e50-4b5e-83a5-7385ea4404e6)
 
 [Visite kaartje](https://metehan2003.github.io/your-tribe-profile-card/)
 ![WhatsApp Image 2023-09-08 at 11 36 10 (1)](https://github.com/Metehan2003/your-tribe-profile-card/assets/144008559/4ee41b83-1cdf-4ccd-b2fb-6560b187889e)
